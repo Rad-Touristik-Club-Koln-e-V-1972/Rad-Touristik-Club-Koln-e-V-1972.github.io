@@ -210,8 +210,8 @@ importers:
         specifier: 4.2.1
         version: 4.2.1
       libphonenumber-js:
-        specifier: 1.13.17
-        version: 1.13.17
+        specifier: 1.13.18
+        version: 1.13.18
       maz-ui:
         specifier: 4.9.3
         version: 4.9.3(typescript@7.0.2)(vue-router@5.6.1(@vue/compiler-sfc@3.5.46)(pinia@3.0.4(typescript@7.0.2)(vue@3.5.46(typescript@7.0.2)))(rolldown@1.2.19)(vite@8.3.8(@types/node@26.6.11)(jiti@2.7.0)(sass-embedded@1.108.2)(sass@1.108.2)(terser@5.51.4)(yaml@2.9.1))(vue@3.5.46(typescript@7.0.2)))(vue@3.5.46(typescript@7.0.2))
@@ -2044,8 +2044,8 @@ packages:
   kolorist@1.8.0:
     resolution: {integrity: sha512-Y+60/zizpJ3HRH8DCss+q95yr6145JXZo46OTpFvDZWLfRCE4qChOyk1b26nMaNpfHHgxagk9dXT5OP0Tfe+dQ==}
 
-  libphonenumber-js@1.13.17:
-    resolution: {integrity: sha512-V92dxRHhYTsHF5B6IjR8rtKW6qL7xKuERPFFqZt7XQl8A+NikbwEzjhxGpM+R6JnWjaL7/wokWSdTG/eyYAscQ==}
+  libphonenumber-js@1.13.18:
+    resolution: {integrity: sha512-2Llz3WJHYERXg0S23G9oSK2FX2eVDwjJlNiCaujI7CPedP44tFfChBv6f63hzuHQJnkIXoMOxQZ0M+XmEKjc3Q==}
 
   lightningcss-android-arm64@1.33.0:
     resolution: {integrity: sha512-gEpRTalKdosp4Bb8qWtc2iOgE5SeIHlpS1up9bFq2wAyYhl1UdTObYiHe98zEM9SQvSoqQZ1IQD0JNpg3Ml5pg==}
@@ -4696,7 +4696,7 @@ snapshots:
 
   kolorist@1.8.0: {}
 
-  libphonenumber-js@1.13.17: {}
+  libphonenumber-js@1.13.18: {}
 
   lightningcss-android-arm64@1.33.0:
     optional: true
@@ -4801,7 +4801,7 @@ snapshots:
       '@maz-ui/utils': 4.7.6
       chart.js: 4.6.2
       dayjs: 1.11.23
-      libphonenumber-js: 1.13.17
+      libphonenumber-js: 1.13.18
       valibot: 1.5.0(typescript@7.0.2)
       vue: 3.5.46(typescript@7.0.2)
       vue-chartjs: 5.3.7(chart.js@4.6.2)(vue@3.5.46(typescript@7.0.2))
