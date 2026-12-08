@@ -253,8 +253,8 @@ importers:
         specifier: 26.6.11
         version: 26.6.11
       '@vue/language-server':
-        specifier: 3.3.14
-        version: 3.3.14(typescript@7.0.2)
+        specifier: 3.4.0
+        version: 3.4.0(typescript@7.0.2)
       autoprefixer:
         specifier: 10.7.1
         version: 10.7.1(postcss@8.5.34)
@@ -286,8 +286,8 @@ importers:
         specifier: 0.11.0
         version: 0.11.0
       vue-tsc:
-        specifier: 3.3.14
-        version: 3.3.14(typescript@7.0.2)
+        specifier: 3.4.0
+        version: 3.4.0(typescript@7.0.2)
 
 packages:
 
@@ -1308,19 +1308,19 @@ packages:
       vite: ^5.0.0 || ^6.0.0 || ^7.0.0 || ^8.0.0
       vue: ^3.2.25 || ^3.6.0-rc.15
 
-  '@volar/language-core@2.4.30':
-    resolution: {integrity: sha512-73fjwEV8wat6aOZ6U/y/hqtE30ocrIWECg67b0txGczOMNw+MffLmvJ5fnFfN9drVUEYZzLdaNo6VAy6G6avMw==}
+  '@volar/language-core@2.4.32':
+    resolution: {integrity: sha512-Jsd5/I3vFwAEYCdlITJXPgWF5ZRDhRqGkgs27itCp9lE5ZBA4YaE+Q9w9gM8YUJhJUXR9jygXhhcWQ525fwuaw==}
 
-  '@volar/language-server@2.4.30':
-    resolution: {integrity: sha512-tcP9fzzUBbsLIFHhgnRU4ncQjMn9G9Vax0ffkQmdCrXVEYqRroUepmyC5AVgiju5bCiLD6a55qen5iOTQHkb3g==}
+  '@volar/language-server@2.4.32':
+    resolution: {integrity: sha512-pFmhlLq7H9dQo2nqsORAKUHyaUKB+AHIj+cXm+R6sppOU25NhzS7JFlJX/Tx9jWgU2cmi05kPmoBiY9x5MpVig==}
     peerDependencies:
       typescript: <7
     peerDependenciesMeta:
       typescript:
         optional: true
 
-  '@volar/language-service@2.4.30':
-    resolution: {integrity: sha512-w/xDsASiqC71ggCOm7sTDXDNk/l72XEptodeRC68tgZ0e5QM4hM3zAqBGC7mBctvhrpYwKfMG+t9xcUo2hEFtA==}
+  '@volar/language-service@2.4.32':
+    resolution: {integrity: sha512-8rHrkFj+/WX0jE+hecqYafnso2WXO0DADnoi3+GrNb6vN10k7le4GDnLJSG1JYm8VZTEhnFJBlao2CTCyLj6MQ==}
     peerDependencies:
       typescript: <7
     peerDependenciesMeta:
@@ -1330,11 +1330,11 @@ packages:
   '@volar/source-map@2.4.28':
     resolution: {integrity: sha512-yX2BDBqJkRXfKw8my8VarTyjv48QwxdJtvRgUpNE5erCsgEUdI2DsLbpa+rOQVAJYshY99szEcRDmyHbF10ggQ==}
 
-  '@volar/source-map@2.4.30':
-    resolution: {integrity: sha512-zym1ob/KwDDyN+0jGVtxwbxJSRRnUvv5HspCtz3yEfVVdCG4/dzxJktMGPAgemqRuVs81O0o/y0q3qOUErR8kg==}
+  '@volar/source-map@2.4.32':
+    resolution: {integrity: sha512-RtDBL6WaJZC2k2H1ivuaqlaya+7jJ3XYU7xM4gjlD6gy0CyjmSUyyjllBCrOD9KdRPxKyVE9yeL6m9dZLKPY+A==}
 
-  '@volar/typescript@2.4.30':
-    resolution: {integrity: sha512-/DgA5tgYFPfrLFuSjIMXMGHk1LQv2+P8eny6+BhGNzFJELWIW7UZlc56ZLIRFhLsPpMfIFxM8/HvOPBggrjTZg==}
+  '@volar/typescript@2.4.32':
+    resolution: {integrity: sha512-8VpCMsGqLoI0Gr5YsrkKP0cmbq5pRQLtaGIxmMZammrMKvs/DPtvFWjhimkS7RpynhKMY1aV2fgLftA5nHBvqQ==}
     peerDependencies:
       typescript: <7
     peerDependenciesMeta:
@@ -1398,20 +1398,20 @@ packages:
   '@vue/devtools-shared@8.2.1':
     resolution: {integrity: sha512-Fkac7lUdGReh6pVOi3AYPRGe82LQqRmAfThW7RRligOAP0ZA/Z1z9XLHDM9dv34pV2HRc79DK8uKPeG2fLnA/g==}
 
-  '@vue/language-core@3.3.14':
-    resolution: {integrity: sha512-kRB+3hHg0c+BdD1XLAvwjVMQd5pC05zijSlPDRI3ERvC/s04JlRs5upy2KjeMg/9m9oD5zuMVh9yVvkKfZqoJg==}
+  '@vue/language-core@3.4.0':
+    resolution: {integrity: sha512-YeJWp6IbRr2LdTW8HFLaTEFGD5PZMYqlh3bQuYowlP77+2QOaqFub4xQR/NbHLHL6ENxIR7Tg69Z6KnMRw1E6g==}
 
   '@vue/language-plugin-pug@3.2.9':
     resolution: {integrity: sha512-EaRtg3/1TQo9D20nBex1G3NtWElJbSgiiisZe6TwiNKpSCRwFmmvuAkz+AfMmsQc53si3zbkApU8RF0o6ULQag==}
 
-  '@vue/language-server@3.3.14':
-    resolution: {integrity: sha512-sB/Ie3mP8J+ua7ECipTPtiov7bOtpMtJVj3rEcrxpkns1MxQN5k6pL08oTOQHFS5Ol+U7cEzO6mOu2llASdRNA==}
+  '@vue/language-server@3.4.0':
+    resolution: {integrity: sha512-JSSbmI2tcax5NhAN7fxLJyPHD3R85ZZpV2N1pS1mjADkOYqzYOdK5GZhvgjkScb+3dqi7jRUIRsvYQ88tQTgpA==}
     hasBin: true
     peerDependencies:
       typescript: '*'
 
-  '@vue/language-service@3.3.14':
-    resolution: {integrity: sha512-KJKIcuDJcLWpRTbm2N3Lc+Ri+/9mp7OnWwEBWJit7at8ultnYV09pvTTzh8rpDniEAoTIBt+Blli/b4n07HqDA==}
+  '@vue/language-service@3.4.0':
+    resolution: {integrity: sha512-KRrMHs2PxsLXPF8iu752mLxHeSIlUMIKyMTgJo/1t6b0fUajqCqcoTziLO0tIg1WGw5qHwtbcZL9Tqp/4eQLLg==}
 
   '@vue/reactivity@3.5.47':
     resolution: {integrity: sha512-6iuspHOyn9yenqhwELQiOeBa+JX3bpLVadwg8cwNkslqcOJZHuSUsbF7EUw92nV4ifKjZzF78EQnLThHwOnfAA==}
@@ -1431,8 +1431,8 @@ packages:
   '@vue/shared@3.5.47':
     resolution: {integrity: sha512-MrIBiAoWPEs9NBg2ZElTghaUMDfpVL+Zbogw31saY9vmHXShBncOAUzuYkAVASRWB3AsDhgCcn8L9LDG7Lez2Q==}
 
-  '@vue/typescript-plugin@3.3.14':
-    resolution: {integrity: sha512-+PUukA0VmMDWqNcuGEhoW6aoc1vgMHGkOMVVdYjgDV1jdJJPqqMIPHy23GHM1Lb+VHZqiGIrchvhqg6kDjQpqw==}
+  '@vue/typescript-plugin@3.4.0':
+    resolution: {integrity: sha512-30il3ImhQv01LfotMzFrhX/lDdbS3t6W1o5aemjK4oqHaOyzz4MRalODksaN5DNdPVZSD+loqSq0MEYyeSq8qg==}
 
   '@yeger/debounce@2.0.21':
     resolution: {integrity: sha512-luamlZAVXNiVB+OBJt0+RMXg3E9G6t9zZIHfSli8wiU7vcWHkUXNSjCk1lGk4yNfbrVQY8SFRJsQuF2g5Xs+pA==}
@@ -3003,8 +3003,8 @@ packages:
       chart.js: ^4.1.1
       vue: ^3.0.0-0 || ^2.7.0
 
-  vue-component-meta@3.3.14:
-    resolution: {integrity: sha512-OQT0AVGbFjmo/aIsyrNN8M3zR3D7U3SNyQPzVlotl89dxIdhhy95wYALiiFrHkBWyvTLRxMRQ3cqkbOMHEh8DQ==}
+  vue-component-meta@3.4.0:
+    resolution: {integrity: sha512-uP+UJr7yRFmoqKUmAgPAIOF20gteBscP5dKu8xwUkFZHt9v9hq9IIrsN+zcUYmoCRqkwQt3W+1TzHjxVT9kbGA==}
     peerDependencies:
       typescript: '*'
     peerDependenciesMeta:
@@ -3040,8 +3040,8 @@ packages:
       vite:
         optional: true
 
-  vue-tsc@3.3.14:
-    resolution: {integrity: sha512-URAu2H9AuMZMg9GCgnqbaHHHd8pBZRAwNV2e2yYS8VDsoTVXHiOSo663OS6DkEvauQ2yixn5TPFJ9WV9QIspkA==}
+  vue-tsc@3.4.0:
+    resolution: {integrity: sha512-+EsoxXjDGdxBo6eyzG9toRnnQSvVp8FaIzg7VNBEvtm20svPsNi5/GB7pajGx3OHHj6fZfVog0XxEBc8t3WKxQ==}
     hasBin: true
     peerDependencies:
       typescript: '>=5.0.0'
@@ -3938,15 +3938,15 @@ snapshots:
       vite: 8.3.8(@types/node@26.6.11)(jiti@2.7.0)(sass-embedded@1.108.2)(sass@1.108.2)(terser@5.51.4)(yaml@2.9.1)
       vue: 3.5.47(typescript@7.0.2)
 
-  '@volar/language-core@2.4.30':
+  '@volar/language-core@2.4.32':
     dependencies:
-      '@volar/source-map': 2.4.30
+      '@volar/source-map': 2.4.32
 
-  '@volar/language-server@2.4.30(typescript@7.0.2)':
+  '@volar/language-server@2.4.32(typescript@7.0.2)':
     dependencies:
-      '@volar/language-core': 2.4.30
-      '@volar/language-service': 2.4.30(typescript@7.0.2)
-      '@volar/typescript': 2.4.30(typescript@7.0.2)
+      '@volar/language-core': 2.4.32
+      '@volar/language-service': 2.4.32(typescript@7.0.2)
+      '@volar/typescript': 2.4.32(typescript@7.0.2)
       path-browserify: 1.0.1
       request-light: 0.7.0
       vscode-languageserver: 9.0.1
@@ -3956,9 +3956,9 @@ snapshots:
     optionalDependencies:
       typescript: 7.0.2
 
-  '@volar/language-service@2.4.30(typescript@7.0.2)':
+  '@volar/language-service@2.4.32(typescript@7.0.2)':
     dependencies:
-      '@volar/language-core': 2.4.30
+      '@volar/language-core': 2.4.32
       vscode-languageserver-protocol: 3.18.7
       vscode-languageserver-textdocument: 1.0.16
       vscode-uri: 3.2.0
@@ -3967,12 +3967,12 @@ snapshots:
 
   '@volar/source-map@2.4.28': {}
 
-  '@volar/source-map@2.4.30': {}
+  '@volar/source-map@2.4.32': {}
 
-  '@volar/typescript@2.4.30(typescript@7.0.2)':
+  '@volar/typescript@2.4.32(typescript@7.0.2)':
     dependencies:
-      '@volar/language-core': 2.4.30
-      '@volar/language-service': 2.4.30(typescript@7.0.2)
+      '@volar/language-core': 2.4.32
+      '@volar/language-service': 2.4.32(typescript@7.0.2)
       path-browserify: 1.0.1
       vscode-uri: 3.2.0
     optionalDependencies:
@@ -4089,11 +4089,11 @@ snapshots:
 
   '@vue/devtools-shared@8.2.1': {}
 
-  '@vue/language-core@3.3.14':
+  '@vue/language-core@3.4.0':
     dependencies:
-      '@volar/language-core': 2.4.30
-      '@vue/compiler-dom': 3.5.46
-      '@vue/shared': 3.5.46
+      '@volar/language-core': 2.4.32
+      '@vue/compiler-dom': 3.5.47
+      '@vue/shared': 3.5.47
       alien-signals: 3.2.1
       muggle-string: 0.4.1
       path-browserify: 1.0.1
@@ -4107,28 +4107,28 @@ snapshots:
       pug-parser: 6.0.0
       vscode-languageserver-textdocument: 1.0.16
 
-  '@vue/language-server@3.3.14(typescript@7.0.2)':
+  '@vue/language-server@3.4.0(typescript@7.0.2)':
     dependencies:
-      '@volar/language-server': 2.4.30(typescript@7.0.2)
-      '@vue/language-core': 3.3.14
-      '@vue/language-service': 3.3.14(typescript@7.0.2)
-      '@vue/typescript-plugin': 3.3.14(typescript@7.0.2)
+      '@volar/language-server': 2.4.32(typescript@7.0.2)
+      '@vue/language-core': 3.4.0
+      '@vue/language-service': 3.4.0(typescript@7.0.2)
+      '@vue/typescript-plugin': 3.4.0(typescript@7.0.2)
       typescript: 7.0.2
       vscode-uri: 3.2.0
 
-  '@vue/language-service@3.3.14(typescript@7.0.2)':
+  '@vue/language-service@3.4.0(typescript@7.0.2)':
     dependencies:
-      '@volar/language-service': 2.4.30(typescript@7.0.2)
-      '@vue/language-core': 3.3.14
-      '@vue/shared': 3.5.46
+      '@volar/language-service': 2.4.32(typescript@7.0.2)
+      '@vue/language-core': 3.4.0
+      '@vue/shared': 3.5.47
       path-browserify: 1.0.1
-      volar-service-css: 0.0.71(@volar/language-service@2.4.30(typescript@7.0.2))
-      volar-service-emmet: 0.0.71(@volar/language-service@2.4.30(typescript@7.0.2))
-      volar-service-html: 0.0.71(@volar/language-service@2.4.30(typescript@7.0.2))
-      volar-service-json: 0.0.71(@volar/language-service@2.4.30(typescript@7.0.2))
+      volar-service-css: 0.0.71(@volar/language-service@2.4.32(typescript@7.0.2))
+      volar-service-emmet: 0.0.71(@volar/language-service@2.4.32(typescript@7.0.2))
+      volar-service-html: 0.0.71(@volar/language-service@2.4.32(typescript@7.0.2))
+      volar-service-json: 0.0.71(@volar/language-service@2.4.32(typescript@7.0.2))
       volar-service-pug: 0.0.71(typescript@7.0.2)
-      volar-service-pug-beautify: 0.0.71(@volar/language-service@2.4.30(typescript@7.0.2))
-      volar-service-typescript: 0.0.71(@volar/language-service@2.4.30(typescript@7.0.2))(typescript@7.0.2)
+      volar-service-pug-beautify: 0.0.71(@volar/language-service@2.4.32(typescript@7.0.2))
+      volar-service-typescript: 0.0.71(@volar/language-service@2.4.32(typescript@7.0.2))(typescript@7.0.2)
       vscode-html-languageservice: 5.6.2
       vscode-uri: 3.2.0
     transitivePeerDependencies:
@@ -4160,13 +4160,13 @@ snapshots:
 
   '@vue/shared@3.5.47': {}
 
-  '@vue/typescript-plugin@3.3.14(typescript@7.0.2)':
+  '@vue/typescript-plugin@3.4.0(typescript@7.0.2)':
     dependencies:
-      '@volar/typescript': 2.4.30(typescript@7.0.2)
-      '@vue/language-core': 3.3.14
-      '@vue/shared': 3.5.46
+      '@volar/typescript': 2.4.32(typescript@7.0.2)
+      '@vue/language-core': 3.4.0
+      '@vue/shared': 3.5.47
       path-browserify: 1.0.1
-      vue-component-meta: 3.3.14(typescript@7.0.2)
+      vue-component-meta: 3.4.0(typescript@7.0.2)
     transitivePeerDependencies:
       - typescript
 
@@ -5500,55 +5500,55 @@ snapshots:
       terser: 5.51.4
       yaml: 2.9.1
 
-  volar-service-css@0.0.71(@volar/language-service@2.4.30(typescript@7.0.2)):
+  volar-service-css@0.0.71(@volar/language-service@2.4.32(typescript@7.0.2)):
     dependencies:
       vscode-css-languageservice: 6.3.10
       vscode-languageserver-textdocument: 1.0.16
       vscode-uri: 3.2.0
     optionalDependencies:
-      '@volar/language-service': 2.4.30(typescript@7.0.2)
+      '@volar/language-service': 2.4.32(typescript@7.0.2)
 
-  volar-service-emmet@0.0.71(@volar/language-service@2.4.30(typescript@7.0.2)):
+  volar-service-emmet@0.0.71(@volar/language-service@2.4.32(typescript@7.0.2)):
     dependencies:
       '@emmetio/css-parser': 0.4.1
       '@emmetio/html-matcher': 1.3.0
       '@vscode/emmet-helper': 2.11.0
       vscode-uri: 3.2.0
     optionalDependencies:
-      '@volar/language-service': 2.4.30(typescript@7.0.2)
+      '@volar/language-service': 2.4.32(typescript@7.0.2)
 
-  volar-service-html@0.0.71(@volar/language-service@2.4.30(typescript@7.0.2)):
+  volar-service-html@0.0.71(@volar/language-service@2.4.32(typescript@7.0.2)):
     dependencies:
       vscode-html-languageservice: 5.6.2
       vscode-languageserver-textdocument: 1.0.16
       vscode-uri: 3.2.0
     optionalDependencies:
-      '@volar/language-service': 2.4.30(typescript@7.0.2)
+      '@volar/language-service': 2.4.32(typescript@7.0.2)
 
-  volar-service-json@0.0.71(@volar/language-service@2.4.30(typescript@7.0.2)):
+  volar-service-json@0.0.71(@volar/language-service@2.4.32(typescript@7.0.2)):
     dependencies:
       vscode-json-languageservice: 5.7.2
       vscode-uri: 3.2.0
     optionalDependencies:
-      '@volar/language-service': 2.4.30(typescript@7.0.2)
+      '@volar/language-service': 2.4.32(typescript@7.0.2)
 
-  volar-service-pug-beautify@0.0.71(@volar/language-service@2.4.30(typescript@7.0.2)):
+  volar-service-pug-beautify@0.0.71(@volar/language-service@2.4.32(typescript@7.0.2)):
     dependencies:
       '@johnsoncodehk/pug-beautify': 0.2.2
     optionalDependencies:
-      '@volar/language-service': 2.4.30(typescript@7.0.2)
+      '@volar/language-service': 2.4.32(typescript@7.0.2)
 
   volar-service-pug@0.0.71(typescript@7.0.2):
     dependencies:
-      '@volar/language-service': 2.4.30(typescript@7.0.2)
+      '@volar/language-service': 2.4.32(typescript@7.0.2)
       '@vue/language-plugin-pug': 3.2.9
-      volar-service-html: 0.0.71(@volar/language-service@2.4.30(typescript@7.0.2))
+      volar-service-html: 0.0.71(@volar/language-service@2.4.32(typescript@7.0.2))
       vscode-html-languageservice: 5.6.2
       vscode-languageserver-textdocument: 1.0.16
     transitivePeerDependencies:
       - typescript
 
-  volar-service-typescript@0.0.71(@volar/language-service@2.4.30(typescript@7.0.2))(typescript@7.0.2):
+  volar-service-typescript@0.0.71(@volar/language-service@2.4.32(typescript@7.0.2))(typescript@7.0.2):
     dependencies:
       path-browserify: 1.0.1
       semver: 7.8.6
@@ -5557,7 +5557,7 @@ snapshots:
       vscode-nls: 5.2.0
       vscode-uri: 3.2.0
     optionalDependencies:
-      '@volar/language-service': 2.4.30(typescript@7.0.2)
+      '@volar/language-service': 2.4.32(typescript@7.0.2)
       typescript: 7.0.2
 
   vscode-css-languageservice@6.3.10:
@@ -5615,10 +5615,10 @@ snapshots:
       chart.js: 4.6.2
       vue: 3.5.47(typescript@7.0.2)
 
-  vue-component-meta@3.3.14(typescript@7.0.2):
+  vue-component-meta@3.4.0(typescript@7.0.2):
     dependencies:
-      '@volar/typescript': 2.4.30(typescript@7.0.2)
-      '@vue/language-core': 3.3.14
+      '@volar/typescript': 2.4.32(typescript@7.0.2)
+      '@vue/language-core': 3.4.0
       path-browserify: 1.0.1
     optionalDependencies:
       typescript: 7.0.2
@@ -5661,10 +5661,10 @@ snapshots:
       - unloader
       - webpack
 
-  vue-tsc@3.3.14(typescript@7.0.2):
+  vue-tsc@3.4.0(typescript@7.0.2):
     dependencies:
-      '@volar/typescript': 2.4.30(typescript@7.0.2)
-      '@vue/language-core': 3.3.14
+      '@volar/typescript': 2.4.32(typescript@7.0.2)
+      '@vue/language-core': 3.4.0
       typescript: 7.0.2
 
   vue@3.5.47(typescript@7.0.2):
