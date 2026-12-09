@@ -201,8 +201,8 @@ importers:
         specifier: 6.1.5
         version: 6.1.5(vue@3.5.47(typescript@7.0.2))
       date-holidays:
-        specifier: 3.40.0
-        version: 3.40.0
+        specifier: 3.40.1
+        version: 3.40.1
       german-metadata:
         specifier: 2.0.1
         version: 2.0.1
@@ -1685,8 +1685,8 @@ packages:
     resolution: {integrity: sha512-41qmuFwuiOE7qwIQCbmF+/WyHc7+eeBWje/3yMiT8pGdSXs+RpXAfY1i6ZD+/6x4ZJPiorwd8V2B4jbjQL09iw==}
     engines: {node: '>=12.0.0'}
 
-  date-holidays@3.40.0:
-    resolution: {integrity: sha512-80YUTZpteFgHemDOJTB1d6O0qRW5bZmZzYCp183RSM0kMirOFEjZMWFS29w+pcUSmaBfFje2uuFqap4s73sgpQ==}
+  date-holidays@3.40.1:
+    resolution: {integrity: sha512-UJHLT4/LgTXdGpdiR41cV9o2m4Ebu8Phu9gFDJOw3Ob0vVWdRHDL+dsG+OJssgs76cFSJdHxn8FRkdf7OjJfXQ==}
     engines: {node: '>=12.0.0'}
     hasBin: true
 
@@ -4419,7 +4419,7 @@ snapshots:
       jalaali-js: 2.0.1
       moment-timezone: 0.6.6
 
-  date-holidays@3.40.0:
+  date-holidays@3.40.1:
     dependencies:
       date-holidays-parser: 3.7.0
       js-yaml: 5.5.0
