@@ -228,8 +228,8 @@ importers:
         specifier: 2.36.0
         version: 2.36.0
       signature_pad:
-        specifier: 5.1.8
-        version: 5.1.8
+        specifier: 5.1.9
+        version: 5.1.9
       vue:
         specifier: 3.5.47
         version: 3.5.47(typescript@7.0.2)
@@ -2626,8 +2626,8 @@ packages:
     resolution: {integrity: sha512-7++dFhtcx3353uBaq8DDR4NuxBetBzC7ZQOhmTQInHEd6bSrXdiEyzCvG07Z44UYdLShWUyXt5M/yhz8ekcb1A==}
     engines: {node: '>=8'}
 
-  signature_pad@5.1.8:
-    resolution: {integrity: sha512-OlLrtsQhr/c4KesnhlcHHkTkllBDg+TqBoOeq8eoig9F29gkOkVoCIize3OKYCZ7jyxBH1SJEvUI+A0nMnedkw==}
+  signature_pad@5.1.9:
+    resolution: {integrity: sha512-APnSztiw0vu8QHIErCv6+8GcqZHImLaq4nnQSvPaUaN8KjevB78OqnQMI0qTpO61JwsDJiungHsSNEY5P+fI+w==}
 
   sisteransi@2.0.0:
     resolution: {integrity: sha512-2WCqLdt12eN6ehLI50S2/ZxoowXU3DD1KVPRyVP0WEsFahrGZZmCdq1K59qjJljMRIDTwx1D9YaRK+hDneBUMg==}
@@ -5292,7 +5292,7 @@ snapshots:
 
   shebang-regex@3.0.0: {}
 
-  signature_pad@5.1.8: {}
+  signature_pad@5.1.9: {}
 
   sisteransi@2.0.0: {}
 
