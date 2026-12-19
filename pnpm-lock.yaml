@@ -214,7 +214,7 @@ importers:
         version: 1.13.18
       maz-ui:
         specifier: 4.9.3
-        version: 4.9.3(typescript@7.0.2)(vue-router@5.7.1(@vue/compiler-sfc@3.5.47)(pinia@3.0.4(typescript@7.0.2)(vue@3.5.47(typescript@7.0.2)))(rolldown@1.2.19)(vite@8.3.8(@types/node@26.6.12)(jiti@2.7.0)(sass-embedded@1.108.2)(sass@1.108.2)(terser@5.51.4)(yaml@2.9.1))(vue@3.5.47(typescript@7.0.2)))(vue@3.5.47(typescript@7.0.2))
+        version: 4.9.3(typescript@7.0.2)(vue-router@5.7.2(@vue/compiler-sfc@3.5.47)(pinia@3.0.4(typescript@7.0.2)(vue@3.5.47(typescript@7.0.2)))(rolldown@1.2.19)(vite@8.3.8(@types/node@26.6.12)(jiti@2.7.0)(sass-embedded@1.108.2)(sass@1.108.2)(terser@5.51.4)(yaml@2.9.1))(vue@3.5.47(typescript@7.0.2)))(vue@3.5.47(typescript@7.0.2))
       mime:
         specifier: 4.1.2
         version: 4.1.2
@@ -234,8 +234,8 @@ importers:
         specifier: 3.5.47
         version: 3.5.47(typescript@7.0.2)
       vue-router:
-        specifier: 5.7.1
-        version: 5.7.1(@vue/compiler-sfc@3.5.47)(pinia@3.0.4(typescript@7.0.2)(vue@3.5.47(typescript@7.0.2)))(rolldown@1.2.19)(vite@8.3.8(@types/node@26.6.12)(jiti@2.7.0)(sass-embedded@1.108.2)(sass@1.108.2)(terser@5.51.4)(yaml@2.9.1))(vue@3.5.47(typescript@7.0.2))
+        specifier: 5.7.2
+        version: 5.7.2(@vue/compiler-sfc@3.5.47)(pinia@3.0.4(typescript@7.0.2)(vue@3.5.47(typescript@7.0.2)))(rolldown@1.2.19)(vite@8.3.8(@types/node@26.6.12)(jiti@2.7.0)(sass-embedded@1.108.2)(sass@1.108.2)(terser@5.51.4)(yaml@2.9.1))(vue@3.5.47(typescript@7.0.2))
     devDependencies:
       '@commitlint/cli':
         specifier: 21.3.0
@@ -245,10 +245,10 @@ importers:
         version: 21.3.0
       '@quasar/app-vite':
         specifier: 3.10.4
-        version: 3.10.4(@types/node@26.6.12)(pinia@3.0.4(typescript@7.0.2)(vue@3.5.47(typescript@7.0.2)))(quasar@2.36.0)(sass@1.108.2)(supports-color@8.1.1)(terser@5.51.4)(typescript@7.0.2)(vue-router@5.7.1(@vue/compiler-sfc@3.5.47)(pinia@3.0.4(typescript@7.0.2)(vue@3.5.47(typescript@7.0.2)))(rolldown@1.2.19)(vite@8.3.8(@types/node@26.6.12)(jiti@2.7.0)(sass-embedded@1.108.2)(sass@1.108.2)(terser@5.51.4)(yaml@2.9.1))(vue@3.5.47(typescript@7.0.2)))(vue@3.5.47(typescript@7.0.2))(yaml@2.9.1)
+        version: 3.10.4(@types/node@26.6.12)(pinia@3.0.4(typescript@7.0.2)(vue@3.5.47(typescript@7.0.2)))(quasar@2.36.0)(sass@1.108.2)(supports-color@8.1.1)(terser@5.51.4)(typescript@7.0.2)(vue-router@5.7.2(@vue/compiler-sfc@3.5.47)(pinia@3.0.4(typescript@7.0.2)(vue@3.5.47(typescript@7.0.2)))(rolldown@1.2.19)(vite@8.3.8(@types/node@26.6.12)(jiti@2.7.0)(sass-embedded@1.108.2)(sass@1.108.2)(terser@5.51.4)(yaml@2.9.1))(vue@3.5.47(typescript@7.0.2)))(vue@3.5.47(typescript@7.0.2))(yaml@2.9.1)
       '@quasar/quasar-app-extension-qcalendar':
         specifier: 5.4.0
-        version: 5.4.0(@quasar/app-vite@3.10.4(@types/node@26.6.12)(pinia@3.0.4(typescript@7.0.2)(vue@3.5.47(typescript@7.0.2)))(quasar@2.36.0)(sass@1.108.2)(supports-color@8.1.1)(terser@5.51.4)(typescript@7.0.2)(vue-router@5.7.1(@vue/compiler-sfc@3.5.47)(pinia@3.0.4(typescript@7.0.2)(vue@3.5.47(typescript@7.0.2)))(rolldown@1.2.19)(vite@8.3.8(@types/node@26.6.12)(jiti@2.7.0)(sass-embedded@1.108.2)(sass@1.108.2)(terser@5.51.4)(yaml@2.9.1))(vue@3.5.47(typescript@7.0.2)))(vue@3.5.47(typescript@7.0.2))(yaml@2.9.1))
+        version: 5.4.0(@quasar/app-vite@3.10.4(@types/node@26.6.12)(pinia@3.0.4(typescript@7.0.2)(vue@3.5.47(typescript@7.0.2)))(quasar@2.36.0)(sass@1.108.2)(supports-color@8.1.1)(terser@5.51.4)(typescript@7.0.2)(vue-router@5.7.2(@vue/compiler-sfc@3.5.47)(pinia@3.0.4(typescript@7.0.2)(vue@3.5.47(typescript@7.0.2)))(rolldown@1.2.19)(vite@8.3.8(@types/node@26.6.12)(jiti@2.7.0)(sass-embedded@1.108.2)(sass@1.108.2)(terser@5.51.4)(yaml@2.9.1))(vue@3.5.47(typescript@7.0.2)))(vue@3.5.47(typescript@7.0.2))(yaml@2.9.1))
       '@types/node':
         specifier: 26.6.12
         version: 26.6.12
@@ -3007,14 +3007,14 @@ packages:
       '@vue/composition-api':
         optional: true
 
-  vue-router@5.7.1:
-    resolution: {integrity: sha512-D1kuSYLISxtBVeS+DZUqImvmuNHJdzI8vUCvfbKb5OhzHxmthYyM8ETDTMoHNhKUukUuNlY14nezAsJcDRAnyA==}
+  vue-router@5.7.2:
+    resolution: {integrity: sha512-U4C7Hm0VnweWPk2D+k0CLxtT60oxSsI5ut5nihEQQbrRJEC1pXos29V8LhD7O9Tm+XM3vWwLG7/jmkrznhdBXw==}
     peerDependencies:
       '@pinia/colada': ^2.0.2
-      '@vue/compiler-sfc': ^3.5.34 || ^3.6.0-0 || ^4.0.0
+      '@vue/compiler-sfc': ^3.5.34 || ^3.6.0-0 || ^4.0.0-0
       pinia: ^3.0.4 || ^4.0.2
       vite: ^7.3.0 || ^8.0.0
-      vue: ^3.5.34 || ^3.6.0-0 || ^4.0.0
+      vue: ^3.5.34 || ^3.6.0-0 || ^4.0.0-0
     peerDependenciesMeta:
       '@pinia/colada':
         optional: true
@@ -3678,7 +3678,7 @@ snapshots:
       tslib: 2.9.1
       tsyringe: 4.10.0
 
-  '@quasar/app-vite@3.10.4(@types/node@26.6.12)(pinia@3.0.4(typescript@7.0.2)(vue@3.5.47(typescript@7.0.2)))(quasar@2.36.0)(sass@1.108.2)(supports-color@8.1.1)(terser@5.51.4)(typescript@7.0.2)(vue-router@5.7.1(@vue/compiler-sfc@3.5.47)(pinia@3.0.4(typescript@7.0.2)(vue@3.5.47(typescript@7.0.2)))(rolldown@1.2.19)(vite@8.3.8(@types/node@26.6.12)(jiti@2.7.0)(sass-embedded@1.108.2)(sass@1.108.2)(terser@5.51.4)(yaml@2.9.1))(vue@3.5.47(typescript@7.0.2)))(vue@3.5.47(typescript@7.0.2))(yaml@2.9.1)':
+  '@quasar/app-vite@3.10.4(@types/node@26.6.12)(pinia@3.0.4(typescript@7.0.2)(vue@3.5.47(typescript@7.0.2)))(quasar@2.36.0)(sass@1.108.2)(supports-color@8.1.1)(terser@5.51.4)(typescript@7.0.2)(vue-router@5.7.2(@vue/compiler-sfc@3.5.47)(pinia@3.0.4(typescript@7.0.2)(vue@3.5.47(typescript@7.0.2)))(rolldown@1.2.19)(vite@8.3.8(@types/node@26.6.12)(jiti@2.7.0)(sass-embedded@1.108.2)(sass@1.108.2)(terser@5.51.4)(yaml@2.9.1))(vue@3.5.47(typescript@7.0.2)))(vue@3.5.47(typescript@7.0.2))(yaml@2.9.1)':
     dependencies:
       '@clack/prompts': 1.9.0
       '@quasar/art': 1.0.0
@@ -3713,7 +3713,7 @@ snapshots:
       ts-essentials: 10.2.1(typescript@7.0.2)
       vite: 8.3.8(@types/node@26.6.12)(jiti@2.7.0)(sass-embedded@1.108.2)(sass@1.108.2)(terser@5.51.4)(yaml@2.9.1)
       vue: 3.5.47(typescript@7.0.2)
-      vue-router: 5.7.1(@vue/compiler-sfc@3.5.47)(pinia@3.0.4(typescript@7.0.2)(vue@3.5.47(typescript@7.0.2)))(rolldown@1.2.19)(vite@8.3.8(@types/node@26.6.12)(jiti@2.7.0)(sass-embedded@1.108.2)(sass@1.108.2)(terser@5.51.4)(yaml@2.9.1))(vue@3.5.47(typescript@7.0.2))
+      vue-router: 5.7.2(@vue/compiler-sfc@3.5.47)(pinia@3.0.4(typescript@7.0.2)(vue@3.5.47(typescript@7.0.2)))(rolldown@1.2.19)(vite@8.3.8(@types/node@26.6.12)(jiti@2.7.0)(sass-embedded@1.108.2)(sass@1.108.2)(terser@5.51.4)(yaml@2.9.1))(vue@3.5.47(typescript@7.0.2))
       webpack-merge: 6.0.1
     optionalDependencies:
       pinia: 3.0.4(typescript@7.0.2)(vue@3.5.47(typescript@7.0.2))
@@ -3735,9 +3735,9 @@ snapshots:
 
   '@quasar/extras@2.1.0': {}
 
-  '@quasar/quasar-app-extension-qcalendar@5.4.0(@quasar/app-vite@3.10.4(@types/node@26.6.12)(pinia@3.0.4(typescript@7.0.2)(vue@3.5.47(typescript@7.0.2)))(quasar@2.36.0)(sass@1.108.2)(supports-color@8.1.1)(terser@5.51.4)(typescript@7.0.2)(vue-router@5.7.1(@vue/compiler-sfc@3.5.47)(pinia@3.0.4(typescript@7.0.2)(vue@3.5.47(typescript@7.0.2)))(rolldown@1.2.19)(vite@8.3.8(@types/node@26.6.12)(jiti@2.7.0)(sass-embedded@1.108.2)(sass@1.108.2)(terser@5.51.4)(yaml@2.9.1))(vue@3.5.47(typescript@7.0.2)))(vue@3.5.47(typescript@7.0.2))(yaml@2.9.1))':
+  '@quasar/quasar-app-extension-qcalendar@5.4.0(@quasar/app-vite@3.10.4(@types/node@26.6.12)(pinia@3.0.4(typescript@7.0.2)(vue@3.5.47(typescript@7.0.2)))(quasar@2.36.0)(sass@1.108.2)(supports-color@8.1.1)(terser@5.51.4)(typescript@7.0.2)(vue-router@5.7.2(@vue/compiler-sfc@3.5.47)(pinia@3.0.4(typescript@7.0.2)(vue@3.5.47(typescript@7.0.2)))(rolldown@1.2.19)(vite@8.3.8(@types/node@26.6.12)(jiti@2.7.0)(sass-embedded@1.108.2)(sass@1.108.2)(terser@5.51.4)(yaml@2.9.1))(vue@3.5.47(typescript@7.0.2)))(vue@3.5.47(typescript@7.0.2))(yaml@2.9.1))':
     dependencies:
-      '@quasar/app-vite': 3.10.4(@types/node@26.6.12)(pinia@3.0.4(typescript@7.0.2)(vue@3.5.47(typescript@7.0.2)))(quasar@2.36.0)(sass@1.108.2)(supports-color@8.1.1)(terser@5.51.4)(typescript@7.0.2)(vue-router@5.7.1(@vue/compiler-sfc@3.5.47)(pinia@3.0.4(typescript@7.0.2)(vue@3.5.47(typescript@7.0.2)))(rolldown@1.2.19)(vite@8.3.8(@types/node@26.6.12)(jiti@2.7.0)(sass-embedded@1.108.2)(sass@1.108.2)(terser@5.51.4)(yaml@2.9.1))(vue@3.5.47(typescript@7.0.2)))(vue@3.5.47(typescript@7.0.2))(yaml@2.9.1)
+      '@quasar/app-vite': 3.10.4(@types/node@26.6.12)(pinia@3.0.4(typescript@7.0.2)(vue@3.5.47(typescript@7.0.2)))(quasar@2.36.0)(sass@1.108.2)(supports-color@8.1.1)(terser@5.51.4)(typescript@7.0.2)(vue-router@5.7.2(@vue/compiler-sfc@3.5.47)(pinia@3.0.4(typescript@7.0.2)(vue@3.5.47(typescript@7.0.2)))(rolldown@1.2.19)(vite@8.3.8(@types/node@26.6.12)(jiti@2.7.0)(sass-embedded@1.108.2)(sass@1.108.2)(terser@5.51.4)(yaml@2.9.1))(vue@3.5.47(typescript@7.0.2)))(vue@3.5.47(typescript@7.0.2))(yaml@2.9.1)
       '@quasar/quasar-ui-qcalendar': 5.4.0
 
   '@quasar/quasar-ui-qcalendar@5.4.0':
@@ -4795,7 +4795,7 @@ snapshots:
 
   math-intrinsics@1.1.0: {}
 
-  maz-ui@4.9.3(typescript@7.0.2)(vue-router@5.7.1(@vue/compiler-sfc@3.5.47)(pinia@3.0.4(typescript@7.0.2)(vue@3.5.47(typescript@7.0.2)))(rolldown@1.2.19)(vite@8.3.8(@types/node@26.6.12)(jiti@2.7.0)(sass-embedded@1.108.2)(sass@1.108.2)(terser@5.51.4)(yaml@2.9.1))(vue@3.5.47(typescript@7.0.2)))(vue@3.5.47(typescript@7.0.2)):
+  maz-ui@4.9.3(typescript@7.0.2)(vue-router@5.7.2(@vue/compiler-sfc@3.5.47)(pinia@3.0.4(typescript@7.0.2)(vue@3.5.47(typescript@7.0.2)))(rolldown@1.2.19)(vite@8.3.8(@types/node@26.6.12)(jiti@2.7.0)(sass-embedded@1.108.2)(sass@1.108.2)(terser@5.51.4)(yaml@2.9.1))(vue@3.5.47(typescript@7.0.2)))(vue@3.5.47(typescript@7.0.2)):
     dependencies:
       '@floating-ui/vue': 1.1.11(vue@3.5.47(typescript@7.0.2))
       '@maz-ui/cli': 4.7.3(typescript@7.0.2)
@@ -4810,7 +4810,7 @@ snapshots:
       vue: 3.5.47(typescript@7.0.2)
       vue-chartjs: 5.3.7(chart.js@4.6.2)(vue@3.5.47(typescript@7.0.2))
     optionalDependencies:
-      vue-router: 5.7.1(@vue/compiler-sfc@3.5.47)(pinia@3.0.4(typescript@7.0.2)(vue@3.5.47(typescript@7.0.2)))(rolldown@1.2.19)(vite@8.3.8(@types/node@26.6.12)(jiti@2.7.0)(sass-embedded@1.108.2)(sass@1.108.2)(terser@5.51.4)(yaml@2.9.1))(vue@3.5.47(typescript@7.0.2))
+      vue-router: 5.7.2(@vue/compiler-sfc@3.5.47)(pinia@3.0.4(typescript@7.0.2)(vue@3.5.47(typescript@7.0.2)))(rolldown@1.2.19)(vite@8.3.8(@types/node@26.6.12)(jiti@2.7.0)(sass-embedded@1.108.2)(sass@1.108.2)(terser@5.51.4)(yaml@2.9.1))(vue@3.5.47(typescript@7.0.2))
     transitivePeerDependencies:
       - '@vue/composition-api'
       - typescript
@@ -5580,7 +5580,7 @@ snapshots:
     dependencies:
       vue: 3.5.47(typescript@7.0.2)
 
-  vue-router@5.7.1(@vue/compiler-sfc@3.5.47)(pinia@3.0.4(typescript@7.0.2)(vue@3.5.47(typescript@7.0.2)))(rolldown@1.2.19)(vite@8.3.8(@types/node@26.6.12)(jiti@2.7.0)(sass-embedded@1.108.2)(sass@1.108.2)(terser@5.51.4)(yaml@2.9.1))(vue@3.5.47(typescript@7.0.2)):
+  vue-router@5.7.2(@vue/compiler-sfc@3.5.47)(pinia@3.0.4(typescript@7.0.2)(vue@3.5.47(typescript@7.0.2)))(rolldown@1.2.19)(vite@8.3.8(@types/node@26.6.12)(jiti@2.7.0)(sass-embedded@1.108.2)(sass@1.108.2)(terser@5.51.4)(yaml@2.9.1))(vue@3.5.47(typescript@7.0.2)):
     dependencies:
       '@vue-macros/common': 3.1.4(vue@3.5.47(typescript@7.0.2))
       '@vue/devtools-api': 8.2.1
