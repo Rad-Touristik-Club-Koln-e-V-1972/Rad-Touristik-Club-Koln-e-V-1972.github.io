@@ -17,7 +17,7 @@ export default defineStore("membershipRegistration", () => {
       new FeeBuilder()
         .setId("e99cd2d9-6ee6-473d-9892-078a0e77ca59")
         .setName("Erwachsene ab 18 Jahre")
-        .setPrice("60,00")
+        .setPrice("75,00")
         .buildFee(),
       new FeeBuilder()
         .setId("73f9df48-c849-4f5a-bb8a-33e855577909")
