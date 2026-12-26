@@ -40,7 +40,7 @@
   "devDependencies": {
     "@commitlint/cli": "21.3.0",
     "@commitlint/config-conventional": "21.3.0",
-    "@quasar/app-vite": "3.10.4",
+    "@quasar/app-vite": "3.11.0",
     "@quasar/quasar-app-extension-qcalendar": "5.4.0",
     "@types/node": "26.6.12",
     "@vue/language-server": "3.4.4",
