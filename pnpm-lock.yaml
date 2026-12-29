@@ -198,8 +198,8 @@ importers:
         specifier: 5.4.0
         version: 5.4.0
       '@yeger/vue-masonry-wall':
-        specifier: 6.1.5
-        version: 6.1.5(vue@3.5.48(typescript@7.1.2))
+        specifier: 6.1.6
+        version: 6.1.6(vue@3.5.48(typescript@7.1.2))
       date-holidays:
         specifier: 3.40.1
         version: 3.40.1
@@ -1487,8 +1487,8 @@ packages:
   '@yeger/debounce@2.0.21':
     resolution: {integrity: sha512-luamlZAVXNiVB+OBJt0+RMXg3E9G6t9zZIHfSli8wiU7vcWHkUXNSjCk1lGk4yNfbrVQY8SFRJsQuF2g5Xs+pA==}
 
-  '@yeger/vue-masonry-wall@6.1.5':
-    resolution: {integrity: sha512-Y9Jez4ULZztJS30BPqKmAkkwzjvt8BvvLOi/gaHqFlXzRBjXYsh+ffxdBcJXdSYnbdALXw20/CcGnXDT8xroZQ==}
+  '@yeger/vue-masonry-wall@6.1.6':
+    resolution: {integrity: sha512-F0vh7A+4HpvGtzN+oNwopPMLC3DgwzAOPpOqSPP2Bxvt5JEOiG+qDgCVkOQvi9GF32SLhQWDSwiknXnhLysM5g==}
     peerDependencies:
       vue: ^3.5.19
 
@@ -4154,7 +4154,7 @@ snapshots:
 
   '@yeger/debounce@2.0.21': {}
 
-  '@yeger/vue-masonry-wall@6.1.5(vue@3.5.48(typescript@7.1.2))':
+  '@yeger/vue-masonry-wall@6.1.6(vue@3.5.48(typescript@7.1.2))':
     dependencies:
       '@yeger/debounce': 2.0.21
       vue: 3.5.48(typescript@7.1.2)
